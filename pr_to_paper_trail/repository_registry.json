@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "repositories": [
+    {
+      "key": "evalkit",
+      "display_name": "EvalKit",
+      "repository_full_name": "Peippo1/EvalKit",
+      "local_path": "/Users/tim/development/products/EvalKit",
+      "owners": [
+        {
+          "name": "Tim Finch",
+          "email": "tim.o.finch@gmail.com",
+          "github": "Peippo1"
+        }
+      ],
+      "tracker": {
+        "system": "GitHub Projects",
+        "project": "Peippo1/projects/2",
+        "status_mapping_known": false
+      },
+      "documentation_targets": [
+        {
+          "name": "Root README",
+          "kind": "repo_file",
+          "location": "/Users/tim/development/products/EvalKit/README.md"
+        },
+        {
+          "name": "Web README",
+          "kind": "repo_file",
+          "location": "/Users/tim/development/products/EvalKit/web/README.md"
+        },
+        {
+          "name": "Project Overview",
+          "kind": "notion_page",
+          "location": "https://app.notion.com/p/3862f6b56a9d81939ef3edba009949d9"
+        }
+      ],
+      "review_window_days": 7,
+      "health_thresholds": {
+        "stale_pr_days": 14,
+        "long_running_branch_days": 21,
+        "abandoned_work_days": 30
+      }
+    },
+    {
+      "key": "cityscout",
+      "display_name": "CityScout",
+      "repository_full_name": "unknown/CityScout",
+      "local_path": "/Users/tim/Documents/side-projects/finchworks-studio/CityScout",
+      "owners": [
+        {
+          "name": "Tim Finch",
+          "email": "tim.o.finch@gmail.com",
+          "github": "Peippo1"
+        }
+      ],
+      "tracker": {
+        "system": "GitHub Projects",
+        "project": "unknown",
+        "status_mapping_known": false
+      },
+      "documentation_targets": [],
+      "review_window_days": 7,
+      "health_thresholds": {
+        "stale_pr_days": 14,
+        "long_running_branch_days": 21,
+        "abandoned_work_days": 30
+      }
+    },
+    {
+      "key": "campaignforgeai",
+      "display_name": "CampaignForgeAI",
+      "repository_full_name": "unknown/CampaignForgeAI",
+      "local_path": "/Users/tim/development/products/CampaignForgeAI",
+      "owners": [
+        {
+          "name": "Tim Finch",
+          "email": "tim.o.finch@gmail.com",
+          "github": "Peippo1"
+        }
+      ],
+      "tracker": {
+        "system": "GitHub Projects",
+        "project": "unknown",
+        "status_mapping_known": false
+      },
+      "documentation_targets": [],
+      "review_window_days": 7,
+      "health_thresholds": {
+        "stale_pr_days": 14,
+        "long_running_branch_days": 21,
+        "abandoned_work_days": 30
+      }
+    },
+    {
+      "key": "creatorkitai",
+      "display_name": "CreatorKitAI",
+      "repository_full_name": "unknown/CreatorKitAI",
+      "local_path": "/Users/tim/development/products/CreatorKitAI",
+      "owners": [
+        {
+          "name": "Tim Finch",
+          "email": "tim.o.finch@gmail.com",
+          "github": "Peippo1"
+        }
+      ],
+      "tracker": {
+        "system": "GitHub Projects",
+        "project": "unknown",
+        "status_mapping_known": false
+      },
+      "documentation_targets": [],
+      "review_window_days": 7,
+      "health_thresholds": {
+        "stale_pr_days": 14,
+        "long_running_branch_days": 21,
+        "abandoned_work_days": 30
+      }
+    },
+    {
+      "key": "hoxa",
+      "display_name": "Hoxa",
+      "repository_full_name": "unknown/Hoxa",
+      "local_path": "/Users/tim/development/products/Hoxa",
+      "owners": [
+        {
+          "name": "Tim Finch",
+          "email": "tim.o.finch@gmail.com",
+          "github": "Peippo1"
+        }
+      ],
+      "tracker": {
+        "system": "GitHub Projects",
+        "project": "unknown",
+        "status_mapping_known": false
+      },
+      "documentation_targets": [],
+      "review_window_days": 7,
+      "health_thresholds": {
+        "stale_pr_days": 14,
+        "long_running_branch_days": 21,
+        "abandoned_work_days": 30
+      }
+    }
+  ]
+}
+

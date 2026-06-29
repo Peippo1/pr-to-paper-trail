@@ -1,0 +1,41 @@
+{
+  "digest": {
+    "schema_version": "1.0",
+    "mode": "scheduled_digest",
+    "review_window": {
+      "start": "2026-06-27T08:00:00Z",
+      "end": "2026-06-28T08:00:00Z",
+      "timezone": "Europe/London"
+    },
+    "suppression": {
+      "email_sent": false,
+      "suppressed": true,
+      "reason": "No actionable findings detected during this review window."
+    },
+    "repositories": [
+      {
+        "repository_key": "evalkit",
+        "repository_name": "EvalKit",
+        "actionable": false,
+        "summary": "No findings.",
+        "pull_requests": [],
+        "review_recommendations": [],
+        "documentation_signals": [],
+        "follow_on_work": [],
+        "blocked_work": [],
+        "repository_health_signals": [],
+        "approval_needed": []
+      }
+    ],
+    "audit_receipt": {
+      "external_actions_taken": [],
+      "unavailable_context": [],
+      "deferred_actions": []
+    }
+  },
+  "expected": {
+    "suppressed": true,
+    "suppression_reason": "No actionable findings detected during this review window."
+  }
+}
+

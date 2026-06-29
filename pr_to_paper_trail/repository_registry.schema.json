@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/pr-to-paper-trail-repository-registry.schema.json",
+  "title": "PR-to-Paper Trail repository registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "repositories"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "repositories": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/repository" }
+    }
+  },
+  "$defs": {
+    "repository": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "display_name",
+        "repository_full_name",
+        "local_path",
+        "owners",
+        "tracker",
+        "review_window_days",
+        "health_thresholds"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]*$"
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repository_full_name": {
+          "type": "string",
+          "pattern": "^[^/]+/[^/]+$"
+        },
+        "local_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owners": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "email": { "type": ["string", "null"], "format": "email" },
+              "github": { "type": ["string", "null"] }
+            }
+          }
+        },
+        "tracker": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["system", "project"],
+          "properties": {
+            "system": { "type": "string", "minLength": 1 },
+            "project": { "type": "string", "minLength": 1 },
+            "status_mapping_known": { "type": "boolean", "default": false }
+          }
+        },
+        "documentation_targets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "kind", "location"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "kind": { "enum": ["repo_file", "notion_page", "other"] },
+              "location": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "review_window_days": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "health_thresholds": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "stale_pr_days",
+            "long_running_branch_days",
+            "abandoned_work_days"
+          ],
+          "properties": {
+            "stale_pr_days": { "type": "integer", "minimum": 1 },
+            "long_running_branch_days": { "type": "integer", "minimum": 1 },
+            "abandoned_work_days": { "type": "integer", "minimum": 1 }
+          }
+        }
+      }
+    }
+  }
+}
+

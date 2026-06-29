@@ -1,0 +1,95 @@
+{
+  "digest": {
+    "schema_version": "1.0",
+    "mode": "scheduled_digest",
+    "review_window": {
+      "start": "2026-06-21T08:00:00Z",
+      "end": "2026-06-28T08:00:00Z",
+      "timezone": "Europe/London"
+    },
+    "suppression": {
+      "email_sent": true,
+      "suppressed": false,
+      "reason": "Actionable findings detected."
+    },
+    "repositories": [
+      {
+        "repository_key": "evalkit",
+        "repository_name": "EvalKit",
+        "actionable": true,
+        "summary": "One stale PR requires attention.",
+        "pull_requests": [
+          {
+            "number": 35,
+            "title": "Install Vercel Web Analytics",
+            "state": "open",
+            "summary": "Awaiting review with documentation follow-up.",
+            "confidence": {
+              "level": "medium",
+              "reason": "missing issue linkage, but enough supporting context exists",
+              "coverage_score": 35,
+              "signals": [
+                "issue linkage missing",
+                "project context missing",
+                "documentation context found",
+                "verification not completed"
+              ]
+            }
+          }
+        ],
+        "review_recommendations": [
+          {
+            "id": "R01",
+            "summary": "Review PR #35.",
+            "evidence": ["PR #35 open for multiple days"]
+          }
+        ],
+        "documentation_signals": [],
+        "follow_on_work": [],
+        "blocked_work": [],
+        "repository_health_signals": [
+          {
+            "id": "H01",
+            "summary": "PR #35 is stale relative to the configured threshold.",
+            "evidence": ["Updated outside stale window"]
+          }
+        ],
+        "approval_needed": [
+          "Publish any ticket or project update"
+        ]
+      }
+    ],
+    "audit_receipt": {
+      "external_actions_taken": [],
+      "unavailable_context": [],
+      "deferred_actions": [
+        "Publish any ticket or project update"
+      ]
+    }
+  },
+  "expected": {
+    "suppressed": false,
+    "suppression_reason": "Actionable findings detected.",
+    "confidence_checks": [
+      {
+        "number": 35,
+        "expected_level": "medium",
+        "coverage": {
+          "number": 35,
+          "title": "Install Vercel Web Analytics",
+          "state": "open",
+          "summary": "Awaiting review with documentation follow-up.",
+          "has_issue_linkage": false,
+          "has_project_context": false,
+          "has_documentation_context": true,
+          "verification_completed": false,
+          "has_repository_instructions": true,
+          "intent_inferred_from_implementation_only": false,
+          "verification_unavailable": false,
+          "missing_external_context": false
+        }
+      }
+    ]
+  }
+}
+

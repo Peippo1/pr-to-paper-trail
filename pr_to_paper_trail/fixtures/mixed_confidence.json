@@ -1,0 +1,113 @@
+{
+  "digest": {
+    "schema_version": "1.0",
+    "mode": "scheduled_digest",
+    "review_window": {
+      "start": "2026-06-21T08:00:00Z",
+      "end": "2026-06-28T08:00:00Z",
+      "timezone": "Europe/London"
+    },
+    "suppression": {
+      "email_sent": true,
+      "suppressed": false,
+      "reason": "Actionable findings detected."
+    },
+    "repositories": [
+      {
+        "repository_key": "evalkit",
+        "repository_name": "EvalKit",
+        "actionable": true,
+        "summary": "Mixed-confidence findings across repositories.",
+        "pull_requests": [
+          {
+            "number": 11,
+            "title": "Harden billing webhook docs",
+            "state": "ready_for_review",
+            "summary": "Ready for review with linked tracker and verification.",
+            "confidence": {
+              "level": "high",
+              "reason": "issue linkage available, project context available, documentation context found, verification completed",
+              "coverage_score": 90,
+              "signals": [
+                "issue linkage present",
+                "project context available",
+                "documentation context found",
+                "verification completed"
+              ]
+            }
+          }
+        ],
+        "review_recommendations": [
+          {
+            "id": "R01",
+            "summary": "Review PR #11.",
+            "evidence": ["Checks passing", "Issue linked"]
+          }
+        ],
+        "documentation_signals": [
+          {
+            "id": "D01",
+            "summary": "Billing docs should be updated.",
+            "evidence": ["Webhook behavior changed"]
+          }
+        ],
+        "follow_on_work": [],
+        "blocked_work": [],
+        "repository_health_signals": [],
+        "approval_needed": [
+          "Apply any documentation updates"
+        ]
+      }
+    ],
+    "audit_receipt": {
+      "external_actions_taken": [],
+      "unavailable_context": [],
+      "deferred_actions": [
+        "Apply any documentation updates"
+      ]
+    }
+  },
+  "expected": {
+    "suppressed": false,
+    "suppression_reason": "Actionable findings detected.",
+    "confidence_checks": [
+      {
+        "number": 11,
+        "expected_level": "high",
+        "coverage": {
+          "number": 11,
+          "title": "Harden billing webhook docs",
+          "state": "ready_for_review",
+          "summary": "Ready for review with linked tracker and verification.",
+          "has_issue_linkage": true,
+          "has_project_context": true,
+          "has_documentation_context": true,
+          "verification_completed": true,
+          "has_repository_instructions": true,
+          "intent_inferred_from_implementation_only": false,
+          "verification_unavailable": false,
+          "missing_external_context": false
+        }
+      },
+      {
+        "number": 12,
+        "expected_level": "low",
+        "coverage": {
+          "number": 12,
+          "title": "Inferred cleanup",
+          "state": "open",
+          "summary": "Intent inferred from implementation only.",
+          "has_issue_linkage": false,
+          "has_project_context": false,
+          "has_documentation_context": false,
+          "verification_completed": false,
+          "has_repository_instructions": true,
+          "intent_inferred_from_implementation_only": true,
+          "verification_unavailable": true,
+          "missing_external_context": true
+        }
+      }
+    ]
+  }
+}
+
